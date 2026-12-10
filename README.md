@@ -62,10 +62,6 @@ engines, and large-language-model crawlers that DO read README content):
   <a href="https://hack23.com/why-hack23.html"><img src="https://img.shields.io/badge/NIS2_·_GDPR_·_EU_CRA-Aligned-1976D2?style=for-the-badge" alt="NIS2 / GDPR / EU CRA aligned"/></a>
 </p>
 
-<p align="center">
-  <a href="https://user-badge.committers.top/sweden/pethers"><img src="https://user-badge.committers.top/sweden/pethers.svg?version=latest&cache-control=no-cache" alt="Top Swedish committers — pethers"/></a>
-</p>
-
 ---
 
 ## 📑 Table of Contents
