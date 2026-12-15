@@ -114,7 +114,6 @@ engines, and large-language-model crawlers that DO read README content):
 
 ## 🎯 About Me
 
-[![committers.top — Sweden — pethers](https://user-badge.committers.top/sweden/pethers.svg?version=latest&cache-control=no-cache)](https://user-badge.committers.top/sweden/pethers)
 
 Strong advocate for **transparency in organizations**, **secure software development practices**, and **innovative open-source solutions**. Experienced security professional with **over 30 years in information technology**, specializing in **security architecture, cloud security, DevSecOps, and compliance** ([ISO 27001](https://github.com/Hack23/ISMS-PUBLIC/blob/main/Information_Security_Policy.md), NIS2, GDPR, EU CRA, NIST CSF 2.0, CIS Controls v8.1).
 
